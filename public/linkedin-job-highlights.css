@@ -1,0 +1,67 @@
+/* biome-ignore-all lint/complexity/noImportantStyles: User styles need priority over LinkedIn's author styles. */
+
+[data-job-search-pro-highlight="promoted"] {
+  --job-search-pro-rail: #d6bd94;
+  --job-search-pro-fill: rgb(212 170 96 / 6%);
+}
+
+[data-job-search-pro-highlight="applied"] {
+  --job-search-pro-rail: #218257;
+  --job-search-pro-fill: rgb(52 167 105 / 11%);
+}
+
+[data-job-search-pro-highlight] {
+  background-image:
+    linear-gradient(var(--job-search-pro-direction, 90deg), var(--job-search-pro-rail) 3px, transparent 3px),
+    linear-gradient(var(--job-search-pro-fill), var(--job-search-pro-fill)) !important;
+}
+
+[data-job-search-pro-highlight]:dir(rtl) {
+  --job-search-pro-direction: 270deg;
+}
+
+[data-job-search-pro-status="promoted"] {
+  --job-search-pro-badge-text: #76502c;
+  --job-search-pro-badge-fill: #faf1e1;
+  --job-search-pro-badge-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 11 18-6v14L3 14zM6 15l2 5h4l-2-4'/%3E%3C/svg%3E");
+}
+
+[data-job-search-pro-status="applied"] {
+  --job-search-pro-badge-text: #165b3a;
+  --job-search-pro-badge-fill: #c9efda;
+  --job-search-pro-badge-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 4 4L19 6'/%3E%3C/svg%3E");
+}
+
+[data-job-search-pro-status] {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  padding-inline: 7px !important;
+  border-radius: 999px !important;
+  background-color: var(--job-search-pro-badge-fill) !important;
+  color: var(--job-search-pro-badge-text) !important;
+  font-weight: 600 !important;
+}
+
+[data-job-search-pro-status]::before {
+  content: "" !important;
+  flex: 0 0 12px !important;
+  inline-size: 12px !important;
+  block-size: 12px !important;
+  background-color: currentColor !important;
+  mask: var(--job-search-pro-badge-icon) center / contain no-repeat !important;
+}
+
+:is(.theme--dark, [data-theme="dark"]) [data-job-search-pro-highlight="promoted"] {
+  --job-search-pro-rail: #826c4c;
+}
+
+:is(.theme--dark, [data-theme="dark"]) [data-job-search-pro-status="promoted"] {
+  --job-search-pro-badge-text: #e8caa2;
+  --job-search-pro-badge-fill: #423326;
+}
+
+:is(.theme--dark, [data-theme="dark"]) [data-job-search-pro-status="applied"] {
+  --job-search-pro-badge-text: #a7efc5;
+  --job-search-pro-badge-fill: #1a3e2e;
+}

@@ -1,0 +1,38 @@
+{
+  "name": "job-search-pro",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "format": "biome format --write --vcs-enabled=true --vcs-client-kind=git --vcs-use-ignore-file=true .",
+    "lint": "biome lint --vcs-enabled=true --vcs-client-kind=git --vcs-use-ignore-file=true ."
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@playwright/test": "^1.58.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/chrome": "^0.1.30",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.0",
+    "vitest": "^4.0.0",
+    "@types/node": "^24.0.0"
+  }
+}
