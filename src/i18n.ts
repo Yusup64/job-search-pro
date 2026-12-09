@@ -1,3 +1,4 @@
+import { version } from '../package.json'
 import type { Settings } from './core/model'
 
 const copy = {
@@ -9,7 +10,11 @@ const copy = {
   navigation: ['Main navigation', '主导航', 'Navigation principale'],
   loading: ['Loading your searches…', '正在加载搜索设置…', 'Chargement de vos recherches…'],
   retry: ['Try again', '重试', 'Réessayer'],
-  footer: ['Stored locally · No account required · v1.0.1', '仅存本地 · 扩展无需账户 · v1.0.1', 'Stockage local · Sans compte · v1.0.1'],
+  footer: [
+    `Stored locally · No account required · v${version}`,
+    `仅存本地 · 扩展无需账户 · v${version}`,
+    `Stockage local · Sans compte · v${version}`,
+  ],
   sourceOnGitHub: ['View source on GitHub', '在 GitHub 上查看源码', 'Voir le code sur GitHub'],
   jobTitles: ['Job titles', '岗位名称', 'Intitulés de poste'],
   locations: ['Locations', '地区', 'Localisations'],

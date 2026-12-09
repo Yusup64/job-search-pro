@@ -1,5 +1,6 @@
 import { useRef, type ChangeEvent } from 'react'
 import { ChevronRight, Download, FileUp, HelpCircle, Shield, Trash2 } from 'lucide-react'
+import { version } from '../../package.json'
 import { ALL_DATES, HISTORY_RETENTION, LANGUAGES, LIMIT, SORT_ORDERS, type AppState, type Backup, type Settings } from '../core/model'
 import { AppError } from '../core/search'
 import { parseBackup } from '../core/state'
@@ -82,7 +83,7 @@ export function SettingsPage({ app, t, onChange, onImport, onAction, onNotice }:
     </section>
     <section className="settings-group">
       <h3>{t('about')}</h3>
-      <p className="settings-version">{t('version')} <span>1.0.1</span></p>
+      <p className="settings-version">{t('version')} <span>{version}</span></p>
       <div className="settings-actions">
         <button type="button" className="settings-action" onClick={() => onAction('privacy')}><Shield size={15} />{t('privacy')}<ChevronRight size={14} /></button>
         <button type="button" className="settings-action" onClick={() => onAction('compatibility')}><HelpCircle size={15} />{t('compatibility')}<ChevronRight size={14} /></button>
